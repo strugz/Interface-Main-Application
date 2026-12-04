@@ -278,6 +278,9 @@ End Sub
 
 Private Sub Form_Load()
 setFormColors Me
+    cboStatus.Clear
+    cboStatus.AddItem "TRUE"
+    cboStatus.AddItem "FALSE"
     Set rstProfiles = myConnection.Execute("Select * from tbLabClassifications where InstrumentID = '" & InstrumentID & "'")
     Set rstProfileID = myConnection.Execute("Select max(classid) as classID from tbLabClassifications where InstrumentID = '" & InstrumentID & "'")
     If rstProfiles.RecordCount > 0 Then
