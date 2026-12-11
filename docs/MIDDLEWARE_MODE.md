@@ -1,7 +1,9 @@
 # Middleware Mode: Design
 
-Status: **Phase 1 implemented on branch `feature/middleware-mode`. It has not been
-compiled or tested on the build PC yet.** Date: 2026-11-10.
+Status: **Phases 1 and 2 merged (PR #1) and released in Interface.exe v3.1.99 on
+2026-12-04. Off by default. The end-to-end test has not been run yet; run it
+before enabling at a site. DTP output still runs inline (not yet through the
+outbox).** Date: 2026-12-11.
 
 ## Phase 1 as built
 
